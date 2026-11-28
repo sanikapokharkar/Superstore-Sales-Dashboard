@@ -24,10 +24,10 @@ A 2-page interactive Power BI dashboard analysing Superstore sales, profit and c
 ## Screenshots
 
 ### Sales Overview
-![Sales Overview](page1-sales-overview.png)
+![Sales Overview](page1-sales-overview.png.png)
 
 ### Customer & Profitability
-![Customer & Profitability](page2-customer-profitability.png)
+![Customer & Profitability](page2-customer-profitability.png.png)
 
 ## How to open
 Download `Superstore_Sales_Dashboard.pbix` from this repository and open it in Power BI Desktop.
