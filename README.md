@@ -15,10 +15,7 @@ A 2-page interactive Power BI dashboard analysing Superstore sales, profit and c
 - Customers with high average discounts earn little or no profit.
 
 ## Screenshots
-### Sales Overview
 ![Sales Overview](page1-sales-overview.png)
-
-### Customer & Profitability
 ![Customer & Profitability](page2-customer-profitability.png)
 
 ## How to open
